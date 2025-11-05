@@ -5,3 +5,11 @@ name : lokah chapter 1
 director: dominic Arun
 
 release year : 2025
+
+2.
+
+name : pet detective
+
+director: praneesh vijayan
+
+release year : 2025
